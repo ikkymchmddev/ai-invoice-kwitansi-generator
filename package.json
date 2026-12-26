@@ -1,0 +1,27 @@
+{
+  "name": "ai-invoice-kwitansi-generator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Aplikasi web full-stack ringan untuk membuat Invoice & Kwitansi profesional menggunakan Gemini AI, React (Vite), Tailwind CSS, dan Vercel Serverless Functions.",
+  "scripts": {
+    "dev": "node ./node_modules/vite/bin/vite.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "node ./node_modules/vite/bin/vite.js preview"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.7"
+  }
+}
